@@ -56,6 +56,7 @@ Contoh:
 - `IG` menjadi `Instagram`
 ---
 ## DASHBOARD
+<img width="2750" height="1813" alt="Dashboard_page-0001" src="https://github.com/user-attachments/assets/6b64adb1-2f43-4f79-9794-7ff3e20795f6" />
 
 ### KPI Summary
 
