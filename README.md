@@ -23,7 +23,7 @@ Proyek ini menganalisis performa kampanye pemasaran **Kopi Kenangan** selama per
 
 ---
 
-## 3. Cleaning Process
+## Cleaning Process
 
 Proses data cleaning dilakukan menggunakan Microsoft Excel agar data siap dianalisis dan divisualisasikan.
 
