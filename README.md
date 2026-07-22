@@ -1,26 +1,10 @@
 # Campaign Marketing Performance Dashboard
 
-![Dashboard Preview](images/dashboard-preview.png)
-
-## 1. Project Overview
-
-Proyek ini menganalisis performa kampanye pemasaran **Kopi Kenangan** selama periode Januari–Desember 2025. Tujuan utama proyek adalah mengevaluasi efektivitas biaya pemasaran, pendapatan yang dihasilkan, efisiensi setiap kampanye, serta perjalanan pelanggan dari tahap melihat iklan hingga melakukan penukaran voucher.
-
-Proses pengolahan data dilakukan menggunakan **Microsoft Excel**, sedangkan dashboard interaktif dibuat menggunakan **Google Looker Studio**.
-
-Proyek ini bertujuan menjawab beberapa pertanyaan utama:
-
-- Berapa total pendapatan yang dihasilkan dari seluruh kampanye?
-- Berapa total biaya aktual yang dikeluarkan?
-- Seberapa efektif biaya pemasaran dalam menghasilkan pendapatan?
-- Bagaimana perkembangan pendapatan setiap bulan?
-- Kampanye mana yang menghasilkan pendapatan dan ROAS tertinggi?
-- Bagaimana performa marketing funnel?
-- Kampanye mana yang memiliki tingkat konversi tertinggi?
-
+# Project Overview
+Proyek ini menganalisis performa kampanye pemasaran **Kopi Kenangan** selama periode Januari–Desember 2025. Tujuan utama proyek adalah mengevaluasi efektivitas biaya pemasaran, pendapatan yang dihasilkan, efisiensi setiap kampanye, serta perjalanan pelanggan dari tahap melihat iklan hingga melakukan penukaran voucher. Proses pengolahan data dilakukan menggunakan **Microsoft Excel**, sedangkan dashboard interaktif dibuat menggunakan **Google Looker Studio**.
 ---
 
-## 2. Dataset
+## Dataset
 
 Dataset berisi data performa kampanye pemasaran Kopi Kenangan selama tahun 2025.
 
@@ -126,3 +110,75 @@ ROAS = Total Campaign Revenue / Total Actual Spend
 
 Voucher Redemption Rate =
 Vouchers Redeemed / Vouchers Distributed × 100%
+```
+## DASHBOARD
+
+
+### 1. Berapa total pendapatan yang dihasilkan dari seluruh kampanye?
+
+**Visual:** KPI Scorecard – Total Campaign Revenue
+
+**Insight:** Total pendapatan yang dihasilkan dari seluruh kampanye mencapai **Rp48,74 miliar**. Nilai tersebut menunjukkan bahwa kampanye pemasaran memberikan kontribusi pendapatan yang cukup besar selama periode analisis.
+
+**Rekomendasi:** Pertahankan kampanye yang memiliki kontribusi revenue tinggi dan analisis lebih lanjut performanya berdasarkan produk, kota, serta saluran pemasaran. Revenue juga perlu dibandingkan dengan biaya kampanye agar keputusan tidak hanya didasarkan pada besarnya pendapatan.
+
+---
+
+### 2. Berapa total biaya aktual yang dikeluarkan?
+
+**Visual:** KPI Scorecard – Total Actual Spend
+
+**Insight:** Total biaya aktual yang digunakan untuk menjalankan seluruh kampanye mencapai **Rp17,95 miliar**. Biaya tersebut masih lebih rendah dibandingkan total revenue yang dihasilkan.
+
+**Rekomendasi:** Lakukan pemantauan antara anggaran awal dan actual spend pada setiap kampanye. Anggaran dapat dikurangi pada kampanye yang membutuhkan biaya besar tetapi menghasilkan revenue atau ROAS rendah.
+
+---
+
+### 3. Seberapa efektif biaya pemasaran dalam menghasilkan pendapatan?
+
+**Visual:** KPI Scorecard – Return on Ad Spend atau ROAS
+
+**Insight:** Nilai ROAS keseluruhan mencapai **2,72x**. Artinya, setiap **Rp1** biaya pemasaran yang dikeluarkan mampu menghasilkan sekitar **Rp2,72 pendapatan**. Hal ini menunjukkan bahwa kampanye secara keseluruhan mampu menghasilkan revenue yang lebih besar daripada biaya pemasarannya.
+
+**Rekomendasi:** Prioritaskan anggaran pada kampanye yang memiliki ROAS di atas rata-rata. Kampanye dengan ROAS rendah perlu dievaluasi dari sisi target audiens, saluran pemasaran, materi promosi, dan jenis penawaran.
+
+---
+
+### 4. Bagaimana perkembangan pendapatan setiap bulan?
+
+**Visual:** Line Chart – Monthly Campaign Revenue Trend
+
+**Insight:** Pendapatan mengalami fluktuasi sepanjang tahun. Revenue terendah terjadi pada **Februari sebesar Rp3,5 miliar**, sedangkan revenue tertinggi terjadi pada **Desember sebesar Rp4,7 miliar**. Performa pendapatan terlihat meningkat pada akhir tahun, terutama pada November dan Desember.
+
+**Rekomendasi:** Tingkatkan aktivitas promosi pada periode akhir tahun karena memiliki potensi pendapatan yang lebih tinggi. Strategi kampanye yang berhasil pada Desember dapat dianalisis dan diterapkan pada bulan dengan revenue rendah, khususnya Februari dan Juni.
+
+---
+
+### 5. Kampanye mana yang menghasilkan pendapatan dan ROAS tertinggi?
+
+**Visual:** Bar Chart – Top 5 Campaign by Revenue dan ROAS Analysis by Campaign
+
+**Insight:** Kampanye **Year End Treat** menghasilkan revenue tertinggi sebesar sekitar **Rp6,6 miliar**, diikuti oleh **Buy 2 Get 1 sebesar Rp6,1 miliar**. Sementara itu, berdasarkan perhitungan ROAS per kampanye, **Bundle Hemat** memiliki ROAS tertinggi sekitar **3,30x**. Hal ini menunjukkan bahwa kampanye dengan revenue tertinggi belum tentu menjadi kampanye yang paling efisien.
+
+**Rekomendasi:** Pertahankan Year End Treat sebagai kampanye utama untuk menghasilkan pendapatan, tetapi prioritaskan Bundle Hemat untuk efisiensi anggaran. Penentuan anggaran sebaiknya mempertimbangkan kombinasi revenue dan ROAS, bukan hanya salah satu indikator.
+
+---
+
+### 6. Bagaimana performa marketing funnel?
+
+**Visual:** Funnel Chart – Impressions, Clicks, and Vouchers Redeemed
+
+**Insight:** Marketing funnel menghasilkan sekitar **479,56 juta impressions**, **17,77 juta clicks**, dan **2,30 juta vouchers redeemed**. Hanya sekitar **3,71% impressions** yang berhasil menghasilkan klik. Penurunan terbesar terjadi dari tahap impressions menuju clicks, yang menunjukkan bahwa banyak audiens telah melihat iklan tetapi belum tertarik untuk melakukan tindakan lebih lanjut.
+
+**Rekomendasi:** Tingkatkan click-through rate dengan memperbaiki desain iklan, headline, call-to-action, dan segmentasi audiens. Lakukan A/B testing untuk mengetahui materi iklan dan saluran pemasaran yang paling efektif.
+
+---
+
+### 7. Kampanye mana yang memiliki tingkat konversi tertinggi?
+
+**Visual:** Bar Chart – Campaign Click-to-Redemption Rate
+
+**Insight:** Kampanye **Campus Sampling** memiliki tingkat konversi tertinggi sebesar **34,32%**, diikuti oleh **Student Discount sebesar 29,84%**. Hal ini menunjukkan bahwa kampanye dengan target audiens yang lebih spesifik dan penawaran yang relevan mampu menghasilkan konversi lebih tinggi.
+
+**Rekomendasi:** Pertahankan dan perluas Campus Sampling ke lokasi kampus lain. Strategi segmentasi yang digunakan pada Campus Sampling dan Student Discount dapat diterapkan pada kampanye lain agar penawaran lebih sesuai dengan karakteristik target pelanggan.
+
