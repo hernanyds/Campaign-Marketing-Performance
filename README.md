@@ -91,9 +91,8 @@ Contoh:
 - `B2G1` menjadi `Buy 2 Get 1`
 
 ---
-
-## 4. KPI dan Pertanyaan Bisnis
-
+## DASHBOARD
+<img width="898" height="550" alt="Dashboard" src="https://github.com/user-attachments/assets/ddeec671-a6a3-4b6b-94f8-85e36b98cf14" />
 ### KPI Summary
 
 | KPI | Pertanyaan | Hasil |
@@ -111,8 +110,6 @@ ROAS = Total Campaign Revenue / Total Actual Spend
 Voucher Redemption Rate =
 Vouchers Redeemed / Vouchers Distributed × 100%
 ```
-## DASHBOARD
-
 
 ### 1. Berapa total pendapatan yang dihasilkan dari seluruh kampanye?
 
