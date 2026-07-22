@@ -6,19 +6,6 @@ Proyek ini menganalisis performa kampanye pemasaran **Kopi Kenangan** selama per
 
 ## Dataset
 
-Dataset berisi data performa kampanye pemasaran Kopi Kenangan selama tahun 2025.
-
-Setelah proses data cleaning, dataset memiliki:
-
-- **1.200 baris data**
-- **12 kolom**
-- **10 jenis kampanye**
-- **10 kota**
-- **6 jenis produk**
-- **5 saluran pemasaran**
-
-### Kolom Dataset
-
 | Kolom | Keterangan |
 |---|---|
 | Month | Bulan pelaksanaan kampanye |
@@ -50,20 +37,10 @@ Teks dibersihkan dari spasi tambahan, perbedaan kapitalisasi, dan karakter yang 
 
 Contoh:
 
-- ` jakarta ` menjadi `Jakarta`
 - `PAYDAY PROMO` menjadi `Payday Promo`
-- ` instagram ` menjadi `Instagram`
+
 
 ### 3. Memecah Satu Kolom Menjadi Beberapa Kolom
-
-Pada data mentah, beberapa informasi masih digabungkan dalam satu kolom `Campaign_Info`.
-
-Kolom tersebut kemudian dipisahkan menjadi:
-
-- Campaign Name
-- City
-- Product
-- Campaign Channel
 
 Pemisahan dilakukan menggunakan fitur **Text to Columns** di Excel.
 
@@ -71,28 +48,15 @@ Pemisahan dilakukan menggunakan fitur **Text to Columns** di Excel.
 
 Tipe data diperbaiki agar dapat dihitung dan dianalisis dengan benar.
 
-Perbaikan yang dilakukan meliputi:
-
-- Kolom bulan diubah menjadi tipe tanggal.
-- Kolom budget, actual spend, dan revenue diubah menjadi angka.
-- Simbol mata uang dan pemisah angka dihapus.
-- Kolom impressions, clicks, dan voucher diubah menjadi bilangan bulat.
-
 ### 5. Menyeragamkan Teks Menggunakan Replace
 
 Fitur **Find and Replace** digunakan untuk menyeragamkan singkatan dan penamaan kategori.
 
 Contoh:
-
 - `IG` menjadi `Instagram`
-- `Instagram Ads` menjadi `Instagram`
-- `JKT` menjadi `Jakarta`
-- `Jogja` menjadi `Yogyakarta`
-- `B2G1` menjadi `Buy 2 Get 1`
-
 ---
 ## DASHBOARD
-<img width="898" height="550" alt="Dashboard" src="https://github.com/user-attachments/assets/ddeec671-a6a3-4b6b-94f8-85e36b98cf14" />
+
 ### KPI Summary
 
 | KPI | Pertanyaan | Hasil |
